@@ -249,7 +249,7 @@
     },
     {
       "id": "1798284252932",
-      "name": "Github",
+      "name": "GitHub",
       "url": "https://github.com/",
       "category": "cat_1797986611172",
       "desc": "我的仓库",
@@ -260,7 +260,7 @@
     },
     {
       "id": "1798284426648",
-      "name": "proton",
+      "name": "Proton",
       "url": "https://proton.me/",
       "category": "cat_1797987015532",
       "desc": "备用邮箱",
@@ -271,7 +271,7 @@
     },
     {
       "id": "1798285513779",
-      "name": "pingcode",
+      "name": "PingCode",
       "url": "https://pkom20261226113744395.pingcode.com/pjm/projects/DEMO/backlog/7piFY89u",
       "category": "cat_1797986611172",
       "desc": "任务管理",
